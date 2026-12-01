@@ -1,0 +1,205 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rd-velachery-main",
+        "name": "Velachery Main Rd (Vijayanagar–Kaiveli)",
+        "from_node": "zone-velachery",
+        "to_node": "zone-pallikaranai",
+        "length_km": 4.2,
+        "base_flood_depth_m": 0.92,
+        "elevation_m": 1.7,
+        "status": "blocked",
+        "reason": "0.92m standing water detected in UAV frames 9–11 & SAR dark backscatter trough; impassable for wheeled vehicles."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [80.2215, 12.9791],
+          [80.2192, 12.9680],
+          [80.2155, 12.9550],
+          [80.2118, 12.9412]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rd-sardar-patel",
+        "name": "Sardar Patel Rd (Guindy–Adyar)",
+        "from_node": "zone-guindy",
+        "to_node": "zone-adyar",
+        "length_km": 3.1,
+        "base_flood_depth_m": 0.14,
+        "elevation_m": 8.4,
+        "status": "open",
+        "reason": "Elevated carriageway (8.4m) clear of flood surge; primary safe emergency corridor."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [80.2206, 13.0067],
+          [80.2315, 13.0092],
+          [80.2428, 13.0110]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rd-velachery-bypass",
+        "name": "Velachery–Guindy Elevated Link (100ft Rd)",
+        "from_node": "zone-guindy",
+        "to_node": "zone-velachery",
+        "length_km": 3.4,
+        "base_flood_depth_m": 0.38,
+        "elevation_m": 4.6,
+        "status": "partial",
+        "reason": "0.38m waterlogging near Baby Nagar underpass; passable only by high-clearance trucks and rescue boats."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [80.2206, 13.0067],
+          [80.2218, 12.9942],
+          [80.2215, 12.9791]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rd-kotturpuram-canal",
+        "name": "Kotturpuram River Bank Rd",
+        "from_node": "zone-adyar",
+        "to_node": "zone-saidapet",
+        "length_km": 2.8,
+        "base_flood_depth_m": 0.78,
+        "elevation_m": 2.3,
+        "status": "blocked",
+        "reason": "Adyar River embankment overflow (0.78m); 2 fallen transformers and submerged bridge approach."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [80.2428, 13.0110],
+          [80.2335, 13.0165],
+          [80.2231, 13.0213]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rd-anna-salai-saidapet",
+        "name": "Anna Salai Arterial (Guindy–Saidapet)",
+        "from_node": "zone-guindy",
+        "to_node": "zone-saidapet",
+        "length_km": 1.9,
+        "base_flood_depth_m": 0.18,
+        "elevation_m": 7.5,
+        "status": "open",
+        "reason": "High-ground arterial with active storm drains; open for ambulances and evacuation buses."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [80.2206, 13.0067],
+          [80.2219, 13.0145],
+          [80.2231, 13.0213]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rd-mylapore-ramakrishna",
+        "name": "RK Mutt Rd (Adyar–Mylapore)",
+        "from_node": "zone-adyar",
+        "to_node": "zone-mylapore",
+        "length_km": 3.3,
+        "base_flood_depth_m": 0.34,
+        "elevation_m": 4.2,
+        "status": "partial",
+        "reason": "Buckingham Canal backflow causing 0.34m lane flooding at Mandaveli junction; slow single-lane passage."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [80.2428, 13.0110],
+          [80.2562, 13.0225],
+          [80.2684, 13.0339]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rd-saidapet-mylapore-luz",
+        "name": "Chamiers Rd – Luz Bypass (Saidapet–Mylapore)",
+        "from_node": "zone-saidapet",
+        "to_node": "zone-mylapore",
+        "length_km": 5.1,
+        "base_flood_depth_m": 0.12,
+        "elevation_m": 6.8,
+        "status": "open",
+        "reason": "Safe inland detour avoiding Buckingham Canal low-lying corridor."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [80.2231, 13.0213],
+          [80.2440, 13.0295],
+          [80.2684, 13.0339]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rd-omr-taramani",
+        "name": "OMR–Taramani Ridgeway (Adyar–Velachery East)",
+        "from_node": "zone-adyar",
+        "to_node": "zone-velachery",
+        "length_km": 4.6,
+        "base_flood_depth_m": 0.22,
+        "elevation_m": 5.8,
+        "status": "open",
+        "reason": "Elevated IT Corridor deck remains passable; designated primary safe evacuation & supply route to Velachery East."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [80.2428, 13.0110],
+          [80.2442, 12.9896],
+          [80.2282, 12.9822],
+          [80.2215, 12.9791]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rd-pallikaranai-omr-spur",
+        "name": "Thoraipakkam Radial Link (OMR–Pallikaranai East)",
+        "from_node": "zone-velachery",
+        "to_node": "zone-pallikaranai",
+        "length_km": 5.4,
+        "base_flood_depth_m": 0.44,
+        "elevation_m": 3.4,
+        "status": "partial",
+        "reason": "0.44m sheet flow over radial road; boat launch staging point for Pallikaranai Marsh East."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [80.2282, 12.9822],
+          [80.2360, 12.9560],
+          [80.2118, 12.9412]
+        ]
+      }
+    }
+  ]
+}

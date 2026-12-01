@@ -1,0 +1,102 @@
+[
+  {
+    "id": "hosp-fortis-malar",
+    "name": "Adyar Canal Emergency Medical Centre",
+    "type": "hospital",
+    "zone_id": "zone-adyar",
+    "lat": 13.0082,
+    "lon": 80.2548,
+    "capacity": 180,
+    "occupied": 148,
+    "icu_free": 6,
+    "elevation_m": 5.2,
+    "notes": "East approach clear; west canal road waterlogged"
+  },
+  {
+    "id": "hosp-velachery-lifeline",
+    "name": "Velachery Lifeline General Hospital",
+    "type": "hospital",
+    "zone_id": "zone-velachery",
+    "lat": 12.9765,
+    "lon": 80.2248,
+    "capacity": 120,
+    "occupied": 114,
+    "icu_free": 2,
+    "elevation_m": 2.4,
+    "notes": "Near capacity (95%). Generator backup active; northern gate flooded"
+  },
+  {
+    "id": "hosp-guindy-king",
+    "name": "Guindy King Institute Trauma Wing",
+    "type": "hospital",
+    "zone_id": "zone-guindy",
+    "lat": 13.0124,
+    "lon": 80.2179,
+    "capacity": 320,
+    "occupied": 175,
+    "icu_free": 28,
+    "elevation_m": 11.2,
+    "notes": "Elevated ground, full arterial access open — recommended overflow hospital"
+  },
+  {
+    "id": "hosp-mylapore-isabel",
+    "name": "Mylapore St. Isabel Civic Hospital",
+    "type": "hospital",
+    "zone_id": "zone-mylapore",
+    "lat": 13.0384,
+    "lon": 80.2642,
+    "capacity": 210,
+    "occupied": 136,
+    "icu_free": 14,
+    "elevation_m": 6.1,
+    "notes": "Open via Luz Church Road"
+  },
+  {
+    "id": "shel-guindy-anna",
+    "name": "Anna University Relief Shelter (Guindy)",
+    "type": "shelter",
+    "zone_id": "zone-guindy",
+    "lat": 13.0109,
+    "lon": 80.2354,
+    "capacity": 1200,
+    "occupied": 520,
+    "elevation_m": 10.6,
+    "notes": "Dry elevated campus hall, medical triage & boat staging"
+  },
+  {
+    "id": "shel-velachery-school",
+    "name": "Velachery Govt Higher Sec. School Shelter",
+    "type": "shelter",
+    "zone_id": "zone-velachery",
+    "lat": 12.9822,
+    "lon": 80.2282,
+    "capacity": 650,
+    "occupied": 618,
+    "elevation_m": 3.1,
+    "notes": "95% full — divert new evacuees to Taramani / Guindy shelters"
+  },
+  {
+    "id": "shel-taramani-iit",
+    "name": "Taramani Polytechnic Relief Camp",
+    "type": "shelter",
+    "zone_id": "zone-pallikaranai",
+    "lat": 12.9896,
+    "lon": 80.2442,
+    "capacity": 900,
+    "occupied": 340,
+    "elevation_m": 6.8,
+    "notes": "High capacity open via OMR service lane"
+  },
+  {
+    "id": "shel-saidapet-corp",
+    "name": "Saidapet Corporation Community Hall",
+    "type": "shelter",
+    "zone_id": "zone-saidapet",
+    "lat": 13.0238,
+    "lon": 80.2275,
+    "capacity": 500,
+    "occupied": 310,
+    "elevation_m": 5.9,
+    "notes": "Operational with dry food & water stocks"
+  }
+]

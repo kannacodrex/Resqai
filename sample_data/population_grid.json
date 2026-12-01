@@ -1,0 +1,110 @@
+[
+  {
+    "zone_id": "zone-velachery",
+    "zone_name": "Velachery — Vijayanagar Basin",
+    "lat": 12.9791,
+    "lon": 80.2215,
+    "area_km2": 3.8,
+    "grid_population": 42800,
+    "exposed_fraction": 0.24,
+    "elderly_pct": 14.5,
+    "elevation_m": 1.8,
+    "drainage_score": 0.22,
+    "flood_susceptibility": 0.91,
+    "critical_facilities": [
+      "Velachery Lifeline General Hospital",
+      "Velachery Govt Higher Sec. School Shelter",
+      "Vijayanagar 110kV Substation"
+    ]
+  },
+  {
+    "zone_id": "zone-pallikaranai",
+    "zone_name": "Pallikaranai — Marshland East",
+    "lat": 12.9412,
+    "lon": 80.2118,
+    "area_km2": 4.6,
+    "grid_population": 29400,
+    "exposed_fraction": 0.28,
+    "elderly_pct": 11.2,
+    "elevation_m": 1.4,
+    "drainage_score": 0.18,
+    "flood_susceptibility": 0.95,
+    "critical_facilities": [
+      "Pallikaranai Primary Health Post",
+      "Kamakoti Nagar Anganwadi & Senior Care",
+      "200ft Radial Pump Station"
+    ]
+  },
+  {
+    "zone_id": "zone-adyar",
+    "zone_name": "Adyar — Kotturpuram Canal Bank",
+    "lat": 13.0110,
+    "lon": 80.2428,
+    "area_km2": 3.1,
+    "grid_population": 31500,
+    "exposed_fraction": 0.17,
+    "elderly_pct": 16.8,
+    "elevation_m": 2.9,
+    "drainage_score": 0.36,
+    "flood_susceptibility": 0.78,
+    "critical_facilities": [
+      "Adyar Canal Emergency Medical Centre",
+      "Kotturpuram Senior Citizens Home",
+      "Anna Centenary Library Relief Annex"
+    ]
+  },
+  {
+    "zone_id": "zone-mylapore",
+    "zone_name": "Mylapore — Buckingham Canal Corridor",
+    "lat": 13.0339,
+    "lon": 80.2684,
+    "area_km2": 2.7,
+    "grid_population": 38900,
+    "exposed_fraction": 0.11,
+    "elderly_pct": 19.4,
+    "elevation_m": 4.1,
+    "drainage_score": 0.45,
+    "flood_susceptibility": 0.62,
+    "critical_facilities": [
+      "Mylapore St. Isabel Civic Hospital",
+      "Luz Civic Elderly Daycare",
+      "Santhome School Shelter"
+    ]
+  },
+  {
+    "zone_id": "zone-saidapet",
+    "zone_name": "Saidapet — Maraimalai Bridge",
+    "lat": 13.0213,
+    "lon": 80.2231,
+    "area_km2": 2.4,
+    "grid_population": 26700,
+    "exposed_fraction": 0.13,
+    "elderly_pct": 13.1,
+    "elevation_m": 5.3,
+    "drainage_score": 0.52,
+    "flood_susceptibility": 0.58,
+    "critical_facilities": [
+      "Saidapet Corporation Community Hall",
+      "Saidapet Metro Elevated Concourse",
+      "Adyar Gauge Telemetry Post"
+    ]
+  },
+  {
+    "zone_id": "zone-guindy",
+    "zone_name": "Guindy — Elevated Transit Hub",
+    "lat": 13.0067,
+    "lon": 80.2206,
+    "area_km2": 3.5,
+    "grid_population": 21200,
+    "exposed_fraction": 0.04,
+    "elderly_pct": 9.8,
+    "elevation_m": 11.5,
+    "drainage_score": 0.82,
+    "flood_susceptibility": 0.21,
+    "critical_facilities": [
+      "Guindy King Institute Trauma Wing",
+      "Anna University Relief Shelter (Guindy)",
+      "NDRF/SDRF Forward Staging Depot"
+    ]
+  }
+]

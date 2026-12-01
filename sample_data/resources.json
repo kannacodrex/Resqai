@@ -1,0 +1,64 @@
+{
+  "teams": [
+    {
+      "id": "team-ndrf-alpha",
+      "name": "NDRF Swift-Water Alpha",
+      "type": "rescue_team",
+      "personnel": 14,
+      "boats": 2,
+      "medical_kits": 3,
+      "capacity_people": 450,
+      "base_zone_id": "zone-guindy",
+      "speed_kmh": 24,
+      "status": "ready"
+    },
+    {
+      "id": "team-sdrf-bravo",
+      "name": "SDRF Boat Unit Bravo",
+      "type": "boat_squad",
+      "personnel": 10,
+      "boats": 2,
+      "medical_kits": 2,
+      "capacity_people": 380,
+      "base_zone_id": "zone-adyar",
+      "speed_kmh": 22,
+      "status": "ready"
+    },
+    {
+      "id": "team-fire-charlie",
+      "name": "TNFRS Urban Rescue Charlie",
+      "type": "rescue_team",
+      "personnel": 12,
+      "boats": 1,
+      "medical_kits": 2,
+      "capacity_people": 320,
+      "base_zone_id": "zone-guindy",
+      "speed_kmh": 28,
+      "status": "ready"
+    },
+    {
+      "id": "team-med-delta",
+      "name": "108 Mobile Trauma Delta",
+      "type": "medical_unit",
+      "personnel": 8,
+      "boats": 0,
+      "medical_kits": 4,
+      "capacity_people": 280,
+      "base_zone_id": "zone-saidapet",
+      "speed_kmh": 30,
+      "status": "ready"
+    },
+    {
+      "id": "team-coast-echo",
+      "name": "Coastal Amphibious Echo",
+      "type": "boat_squad",
+      "personnel": 10,
+      "boats": 1,
+      "medical_kits": 1,
+      "capacity_people": 300,
+      "base_zone_id": "zone-mylapore",
+      "speed_kmh": 20,
+      "status": "ready"
+    }
+  ]
+}

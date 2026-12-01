@@ -1,0 +1,6 @@
+{
+  "name": "ResQ-Eye",
+  "description": "Agentic AI disaster assessment, geospatial prioritisation, and emergency response PWA.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "gcp_id": "GCP-01",
+    "label": "Kotturpuram Bridge West Abutment",
+    "frame_id": 3,
+    "pixel_u": 1020,
+    "pixel_v": 580,
+    "true_lat": 13.009840,
+    "true_lon": 80.242965,
+    "ground_elev_m": 3.2
+  },
+  {
+    "gcp_id": "GCP-02",
+    "label": "Adyar Canal Culvert Corner",
+    "frame_id": 4,
+    "pixel_u": 880,
+    "pixel_v": 610,
+    "true_lat": 13.008635,
+    "true_lon": 80.241435,
+    "ground_elev_m": 2.9
+  },
+  {
+    "gcp_id": "GCP-03",
+    "label": "Velachery Vijayanagar Junction",
+    "frame_id": 10,
+    "pixel_u": 960,
+    "pixel_v": 540,
+    "true_lat": 12.978885,
+    "true_lon": 80.221560,
+    "ground_elev_m": 1.8
+  },
+  {
+    "gcp_id": "GCP-04",
+    "label": "Velachery Lake Sluice Gate",
+    "frame_id": 10,
+    "pixel_u": 1240,
+    "pixel_v": 460,
+    "true_lat": 12.978805,
+    "true_lon": 80.221365,
+    "ground_elev_m": 1.6
+  },
+  {
+    "gcp_id": "GCP-05",
+    "label": "Pallikaranai Marsh Causeway",
+    "frame_id": 15,
+    "pixel_u": 940,
+    "pixel_v": 560,
+    "true_lat": 12.940950,
+    "true_lon": 80.211885,
+    "ground_elev_m": 1.4
+  },
+  {
+    "gcp_id": "GCP-06",
+    "label": "Pallikaranai Substation Apron",
+    "frame_id": 15,
+    "pixel_u": 690,
+    "pixel_v": 490,
+    "true_lat": 12.940850,
+    "true_lon": 80.212105,
+    "ground_elev_m": 2.1
+  },
+  {
+    "gcp_id": "GCP-07",
+    "label": "Saidapet Maraimalai Bridge North",
+    "frame_id": 16,
+    "pixel_u": 980,
+    "pixel_v": 520,
+    "true_lat": 13.021305,
+    "true_lon": 80.223515,
+    "ground_elev_m": 5.4
+  },
+  {
+    "gcp_id": "GCP-08",
+    "label": "Guindy Industrial Estate Median",
+    "frame_id": 7,
+    "pixel_u": 960,
+    "pixel_v": 540,
+    "true_lat": 12.997105,
+    "true_lon": 80.229650,
+    "ground_elev_m": 9.8
+  }
+]
